@@ -1,0 +1,4 @@
+# Collaborative filtering + experiment tracking (needs a C++ compiler on Windows unless you use conda wheels).
+-r requirements.txt
+scikit-surprise
+mlflow

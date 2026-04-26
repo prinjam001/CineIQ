@@ -1,0 +1,41 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local data & trained artifacts (too large for GitHub; see README)
+data/ml-25m/**
+!data/ml-25m/.gitkeep
+data/tmdb/**
+!data/tmdb/.gitkeep
+data/imdb/**
+!data/imdb/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+data/models/**
+!data/models/.gitkeep
+*.parquet
+*.pkl
+*.npz
+*.npy
+
+# MLflow / IDE
+mlruns/
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Secrets
+.env
+.streamlit/secrets.toml
